@@ -1,0 +1,1 @@
+საიტის სქრინი: ![alt text](Screenshot.jpeg)
